@@ -9,3 +9,7 @@
 * Use Google shell style.
 * Run shellcheck.  Ask before muting a warning; sometimes an exception
   is warranted.
+
+## CI
+
+* Run actionlint on the workflows.
