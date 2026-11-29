@@ -4,6 +4,8 @@
 
 * Be concise.
 
-* Use Google shell style.
+## Shell
 
-* Run shellcheck.  Ask before muting a warning; sometimes that is OK.
+* Use Google shell style.
+* Run shellcheck.  Ask before muting a warning; sometimes an exception
+  is warranted.
