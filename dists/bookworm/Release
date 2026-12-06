@@ -1,0 +1,28 @@
+Origin: charlieh0tel
+Label: charlieh0tel
+Codename: bookworm
+Date: Sun, 06 Dec 2026 15:41:52 UTC
+Architectures: amd64 arm64
+Components: main
+Description: charlieh0tel APT repository
+MD5Sum:
+ 89bb5bbf5e237c530219cc4733f8e2aa 17096 main/binary-amd64/Packages
+ f363ee7abcd991997b73ab0477a9061f 6554 main/binary-amd64/Packages.gz
+ 8320f79d8b28e846498abe21eebdcc27 118 main/binary-amd64/Release
+ bb6646b1c04cc09aae6608a5fc372cec 17367 main/binary-arm64/Packages
+ 78b2a3b3dfe8a224c36d3d784739de5d 6572 main/binary-arm64/Packages.gz
+ 3d813d3f8eba0ba932046763d012bbff 118 main/binary-arm64/Release
+SHA1:
+ a4eb5071fb16323aaaff739d8f4cb0aa395bdbd6 17096 main/binary-amd64/Packages
+ 7e4e80f863683e0faa54578e0cfec29f5ace82df 6554 main/binary-amd64/Packages.gz
+ cdd27bd5dee1f476312c8431950170016692c234 118 main/binary-amd64/Release
+ a1ae8e62e2e5f1d139ee1be4241094730f39e8d4 17367 main/binary-arm64/Packages
+ 85d2846c6a139c773bb3cbe33e936b92d4244945 6572 main/binary-arm64/Packages.gz
+ b3f1501b9b9db38348001250127223710730ec4b 118 main/binary-arm64/Release
+SHA256:
+ 3c0d1731b10863430dc13c2469db3fc6dfeab1f174f077b93b97c64cfd15eb57 17096 main/binary-amd64/Packages
+ 4861843164b2aa4c059a0322dd62f1d36b14b92b2e9b6f1621c7b8ded7d5c883 6554 main/binary-amd64/Packages.gz
+ 6f19a6464fd06cf9d7af5e602400067eac6a89e5c96dadb4cef64a4dbfadbce2 118 main/binary-amd64/Release
+ ad94db8fb38568b218c902723e6a07897188a4f139cfac55beabd6dde4d8a057 17367 main/binary-arm64/Packages
+ 7d5306e329f9e03a82ea5767c8d66de39a2c0541bf13ae2f11210c502991fbd9 6572 main/binary-arm64/Packages.gz
+ 0d4482d92a854b6e9618a607c45d2509431e1bc23e32be01b0345a6758abf75b 118 main/binary-arm64/Release
