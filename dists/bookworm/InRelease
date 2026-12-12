@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: charlieh0tel
+Label: charlieh0tel
+Codename: bookworm
+Date: Sat, 12 Dec 2026 05:33:45 UTC
+Architectures: amd64 arm64
+Components: main
+Description: charlieh0tel APT repository
+MD5Sum:
+ ec7fed2113e279de7a1574663287432c 17104 main/binary-amd64/Packages
+ 78cacbc10d752c76cadf5d530dff97b7 6549 main/binary-amd64/Packages.gz
+ 8320f79d8b28e846498abe21eebdcc27 118 main/binary-amd64/Release
+ 7a6a85b37a1a0b18562fcf4bd1678bc2 17374 main/binary-arm64/Packages
+ 9521a76d0df652b2acc43ad278215edc 6579 main/binary-arm64/Packages.gz
+ 3d813d3f8eba0ba932046763d012bbff 118 main/binary-arm64/Release
+SHA1:
+ 6f6bca555b912999ad94b70199bdbbc71c46d378 17104 main/binary-amd64/Packages
+ c1fa34ad971de4256a41ec96cd7bee3be9096707 6549 main/binary-amd64/Packages.gz
+ cdd27bd5dee1f476312c8431950170016692c234 118 main/binary-amd64/Release
+ a57edf9da95bd40ac262c69dd3dce337e5df3b7b 17374 main/binary-arm64/Packages
+ daa2f096b67055b659dbe6662c68c37abec25fcd 6579 main/binary-arm64/Packages.gz
+ b3f1501b9b9db38348001250127223710730ec4b 118 main/binary-arm64/Release
+SHA256:
+ 1b4ff4940c912130c8cfc345e3989f55306c0bbfc02c16f1a5457d17ac107682 17104 main/binary-amd64/Packages
+ a881b4d7621d6adf99f07326639d84068b6bcf4a34fda014517930751ae25ee2 6549 main/binary-amd64/Packages.gz
+ 6f19a6464fd06cf9d7af5e602400067eac6a89e5c96dadb4cef64a4dbfadbce2 118 main/binary-amd64/Release
+ e1f5fe97ef6191d29394b4e31b96d7696fddc94ee8628a5151d0155a59f3ec21 17374 main/binary-arm64/Packages
+ a10650ada9956b9bcc2b806320c1e4097cd3548c0afbed7550c3568f785faa6b 6579 main/binary-arm64/Packages.gz
+ 0d4482d92a854b6e9618a607c45d2509431e1bc23e32be01b0345a6758abf75b 118 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEY5VGiY2hK0HCYIxSqYZ5Xye5MM8FAmsc3LkACgkQqYZ5Xye5
+MM8Njw//aUzEjF39yjrktzmSliTpPCERplRDTLAEM+u79Sc+CFx/Lot1UmfKCpoe
+RymZiJ5cIHRH1cx99yzHz5i3sGMnKdgLGWSA1sIBYh8JymVa/d7xRuki3s+fogGI
+uB9W3kxe0w9HMFGlbFZVfuGE7nBTvu+yDmvsgBkzqZx7Gs0aXfEszsOgO9v4Fbuo
+VU3AsfhQFgO58A9uyAEJkjmWA+SYHA6yCF8tz6/sqQk7j4mMyu5+LDmHrs1EoUXf
+ylt17899jq+xk8iGyE8QVNP+cqSXn8maVqiCEbJjKYC6j6sJl/ZeM9jIOlp0u3tH
+URoVI74Cr9OLBwpe+4Q4Q+VJVOPYZDWOxkhceqRbrNeplGaqS7y1aCyoG6Q/veBj
+/6BWeqkSPZDNnBxgBBwuYZGthDvIOhG9A07PNF0nSeyTOWBhkHD3DN7YVS9ZCHWB
+XMbdmIm7HVjVCVBShQlHc1uRPfg+nQJtREiX9LnTAZYft6yshP3rmofuYhiSnvdy
+tZC7fadHJ82kas5eMPfPN2rAA0U4vXudTl0uVitoxnK816JZNacciJmg6CFKbGQ0
+NgfMPB6vd0aFIWyPsSVXQdK9fMYO60TuEPmwBy17Hx97WSBpx2zYDk2TGsaYxCyR
+KxcALIEqQIhKSgZid85wbr1wWf/BjNRWvB/u+Y10jNP9AyvppEg=
+=GMjw
+-----END PGP SIGNATURE-----

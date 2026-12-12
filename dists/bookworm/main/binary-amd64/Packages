@@ -1,0 +1,415 @@
+Package: agent-tools
+Version: 1.4.1
+Architecture: all
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 121
+Depends: python3 (>= 3.10), procps, rsync (>= 3.2.3), openssh-client
+Recommends: tmux
+Homepage: https://github.com/charlieh0tel/agent-tools
+Priority: optional
+Section: utils
+Filename: pool/main/a/agent-tools/agent-tools_1.4.1_all.deb
+Size: 35904
+SHA256: e75c1098b41118f9c5e4121854f630c4632712cc55e15740597ed35d551bd65f
+SHA1: 791c6957b9d2b55e2f111e1a43b20c78984d0a3e
+MD5sum: e22b0eb20fe6867786f9b0aa613f4458
+Description: Small tools for working with coding agents
+ agent-install prints the command that installs Claude Code, Codex or
+ Antigravity CLI from its vendor's native installer, set up so the
+ installer leaves shell startup files alone.
+ .
+ agent-ps lists running Claude Code and Codex processes with their
+ working directory, age, tty and tmux pane. Detection is process-based
+ (ps and /proc), and Claude rows are enriched from the per-session
+ metadata Claude Code writes under ~/.claude/sessions.
+ .
+ claude-sync syncs Claude Code sessions between two machines over ssh
+ and rsync, so a session can be resumed on either one.
+ .
+ claude-user runs Claude Code as the account (work, personal, ...) that
+ the current directory belongs to, each with its own config dir.
+
+Package: asl-dmr-bridge
+Version: 2.29.7-1
+Architecture: amd64
+Maintainer: Christopher Hoover (AI6KG) <ch@murgatroid.com>
+Installed-Size: 59314
+Depends: libasound2 (>= 1.0.29), libc6 (>= 2.34), libstdc++6 (>= 11), libudev1, wget
+Priority: optional
+Section: hamradio
+Filename: pool/main/a/asl-dmr-bridge/asl-dmr-bridge_2.29.7-1_amd64.deb
+Size: 27053796
+SHA256: 9d0b785912dbfb252df1818693b9eb4b6e6721520d63d9f6925fae99fa2c0008
+SHA1: ab97e7bb9c84941318319aa01baf2a1a70dc0502
+MD5sum: 23b8c50d452c6fab042992efbfe8e5c4
+Description: Bridge between AllStarLink (ASL3) FM repeaters and Brandmeister DMR networks
+ via the Homebrew protocol.
+ asl-dmr-bridge connects an AllStarLink (ASL3) FM node to a Brandmeister DMR
+ repeater over the Homebrew protocol, transcoding USRP-format audio to AMBE+2
+ via a neural / dynarmic / ThumbDV / AMBEserver backend.  Includes a systemd
+ unit and a sample configuration.
+
+Package: chronymon
+Version: 1.5.1-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/chronymon
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 7615
+Depends: adduser, chrony (>= 4.3), libc6 (>= 2.34)
+Priority: optional
+Section: net
+Filename: pool/main/c/chronymon/chronymon_1.5.1-1_amd64.deb
+Size: 1849928
+SHA256: 2c0a16648ba42fcb79afb7a77dbb2df37205839bd3d238910a55cbd02c5d9cd8
+SHA1: 95e87b6f107b507f67b9295be2151eda3487dfcf
+MD5sum: f6cb6fba89c6e1602218017b7c7654ec
+Description: Records chronyd's tracking and source statistics into SQLite
+ A daemon that records chronyd's tracking, its sources' samples and statistics,
+ and what happens to chronyd and the host -- restarts, steps, boots, crashes --
+ into SQLite, and a browser view that charts it live.  It reads chronyd's
+ control socket and its log files.
+
+Package: jackerymon
+Version: 1.0.7-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/jackerymon
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 13489
+Depends: bluez, libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14), systemd
+Priority: optional
+Section: utils
+Filename: pool/main/j/jackerymon/jackerymon_1.0.7-1_amd64.deb
+Size: 3732804
+SHA256: f460aa5e7407cc0c6f493b64f4fd46f68a1702d775f6c9068ca113d17c5e016d
+SHA1: 16d4ae4df9a3012a9c7811c27fb9d5ad1b641a87
+MD5sum: 6338fbb62c045bc40af7d08c1bb9cb0b
+Description: Jackery Explorer and HomePower monitor over BLE: TUI, daemon, metrics
+ Talks to Jackery Explorer and HomePower power stations over Bluetooth LE,
+ without Jackery's cloud: a live terminal view, settings, and a daemon that
+ serves a web view, Prometheus metrics, status, and control for every unit with
+ a key.
+
+Package: lantiq-exporter
+Version: 0.1.7-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/lantiq-exporter
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 452
+Depends: adduser, libc6 (>= 2.34), openssh-client, sshpass
+Priority: optional
+Section: net
+Filename: pool/main/l/lantiq-exporter/lantiq-exporter_0.1.7-1_amd64.deb
+Size: 198308
+SHA256: 2a532891b0d10c3d2c9e1166b07ded8646d7c6ead4aafa1a772468751d0b250a
+SHA1: 80846bfa110ad8ae85e0c732ab83ec1ce4f18c09
+MD5sum: 5d9fd7c19ef0f3132353dff721f70978
+Description: Prometheus exporter for a Lantiq/Falcon GPON ONT-on-a-stick
+ Reads optical levels, PON/GTC state and GEM counters read-only over SSH from a
+ Lantiq (Falcon) GPON ONT-on-a-stick (FS.com GPON-ONU-34-20BI / Nokia G-010G-A
+ class) and serves them at /metrics for a remote Prometheus or Netdata to
+ scrape. No agent runs on the ONT.
+
+Package: mc683xx-bdm
+Version: 0.5.0-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/mc683xx-bdm
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 1449
+Depends: libc6 (>= 2.34)
+Priority: optional
+Section: electronics
+Filename: pool/main/m/mc683xx-bdm/mc683xx-bdm_0.5.0-1_amd64.deb
+Size: 500072
+SHA256: f6f769d50d0cbf2267ba24e87daa465b78986257bfb37c8c85e6eef8d8bd315f
+SHA1: 40329c64916ee479611a795d4ef75a333597f746
+MD5sum: dc477eb2632087aa97de9aac6a49eb76
+Description: The host side of the mc683xx BDM pod, a USB debugger for CPU32 (683xx)
+ microcontrollers: a library and the `bdm` command line, with a gdb server
+ bdm, the host command line for the mc683xx pod, a USB background debug mode
+ (BDM) pod for Motorola/Freescale CPU32 (683xx) microcontrollers built on a
+ Raspberry Pi Pico.  It halts, resets and runs the target and reads and writes
+ its registers and memory, and serves gdb's remote protocol (bdm gdb).  Includes
+ the pod's udev rule, which gives it to the user at the seat and to group
+ plugdev, and the pod's firmware as a UF2.
+
+Package: ntp250-config
+Version: 0.3.6
+Architecture: all
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Depends: chrony, gpsd, python3-gps, gpiod, ethtool, nftables, systemd-resolved,
+ libubootenv-tool, linux-image-6.18.60-ntp250.3, ntp250-panel
+Recommends: chronymon, unattended-upgrades
+Homepage: https://github.com/charlieh0tel/centerclick-chrony
+Priority: optional
+Section: admin
+Filename: pool/main/n/ntp250-config/ntp250-config_0.3.6_all.deb
+Size: 11488
+SHA256: ce3b660305f2fbd2df6b34db5b3b20688a9913fbce37998464e0865d9ce8ea76
+SHA1: 90bc938a0f33b3ddc7b2ead8f7b826e36f7ad0a7
+MD5sum: 3fbdb260689c0fb89e090f3eda6249e9
+Description: CenterClick NTP250 configuration for mainline Linux and chrony
+ Units, scripts and settings for the NTP250 (ROCK Pi S on the CHRONOS
+ carrier): kernel and U-Boot boot menus, GPS setup, PPS refclock, front
+ panel (ntp250-panel), firewall, mDNS, timing tweaks and unattended
+ upgrades.
+
+Package: renogymon-aprs
+Version: 1.5.3-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/renogymon
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 7110
+Depends: libc6 (>= 2.34)
+Priority: optional
+Section: hamradio
+Filename: pool/main/r/renogymon-aprs/renogymon-aprs_1.5.3-1_amd64.deb
+Size: 2199852
+SHA256: 04d297648b30c734317ef2d1587f7c70f9a4fcb3564f2511ca9a7c1bc199422f
+SHA1: 8e027a761f8b01b310d44150eb427c66d776647e
+MD5sum: 17a0018d5efc946a681e691b928b9ac1
+Description: Report Renogy BMS telemetry to APRS via direwolf
+ Reads Renogy BMS telemetry from VictoriaMetrics and reports it to APRS via
+ direwolf.
+
+Package: renogymon-archiver
+Version: 1.5.3-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/renogymon
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 10006
+Depends: libc6 (>= 2.34), rsync
+Recommends: openssh-server
+Priority: optional
+Section: hamradio
+Filename: pool/main/r/renogymon-archiver/renogymon-archiver_1.5.3-1_amd64.deb
+Size: 2735484
+SHA256: 22c0de47d044a90eb045ca2a6f80af42d42ed2b4a64fffc6bd4c130bf43d1656
+SHA1: 9d7864ab8f3422e3c440a54c6fd1ff1db7d6bfc0
+MD5sum: 20f2c9cb89d9be978a2138f1ad12ec46
+Description: Export Renogy BMS metrics from VictoriaMetrics to Parquet
+ Exports Renogy BMS history from VictoriaMetrics to daily Parquet files for an
+ archive host to pull.
+
+Package: renogymon-archiver-puller
+Version: 1.5.3-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/renogymon
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 6063
+Depends: libc6 (>= 2.34), openssh-client, rsync
+Recommends: default-mta | mail-transport-agent
+Priority: optional
+Section: utils
+Filename: pool/main/r/renogymon-archiver-puller/renogymon-archiver-puller_1.5.3-1_amd64.deb
+Size: 1924500
+SHA256: fa8b336cf6c8e1817b5c1dfc438245c18a15f565bb6c5a4932b76d55909f95a8
+SHA1: 1fc5b3a596277e7f3c99e99dd14ccca6495a1b86
+MD5sum: 163a2901bfa41bf8d385119ef583d90e
+Description: Pull Renogy Parquet archives from the RPi4 over Tailscale
+ Pulls daily Parquet archives staged by renogymon-archiver on the RPi4 over
+ rsync/SSH (Tailscale), deleting them on the source after a successful transfer.
+
+Package: renogymon-collector
+Version: 1.5.3-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/renogymon
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 16174
+Depends: libc6 (>= 2.34)
+Priority: optional
+Section: hamradio
+Filename: pool/main/r/renogymon-collector/renogymon-collector_1.5.3-1_amd64.deb
+Size: 4068420
+SHA256: 8bfd15ec503ac02f09cf3eb0e21000d64b382b74ff8d734b93d13baba38289e4
+SHA1: 8dcdfc117f7a93bdd6e53db4ef00ad45bcb76f65
+MD5sum: deef2759846826573c85f99626d762f7
+Description: Collect Renogy BMS metrics to VictoriaMetrics, with a terminal UI
+ Collects Renogy BMS metrics over Bluetooth/serial and exports to
+ VictoriaMetrics, plus a terminal UI.
+
+Package: rotaryclub
+Version: 4.3.3-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/rotaryclub
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 2485
+Depends: libasound2, libasound2 (>= 1.0.29), libc6 (>= 2.34), libdbus-1-3 (>= 1.9.14)
+Priority: optional
+Section: hamradio
+Filename: pool/main/r/rotaryclub/rotaryclub_4.3.3-1_amd64.deb
+Size: 872340
+SHA256: b8fb143ca17b9c97e4aec44b38bcd8447cd1f4802ff6be5b9b806be9cd2d83b7
+SHA1: 5f6aa7f3b5d4580f80aa58004a67be5a2baaafbd
+MD5sum: cbd045f7c460537e2d5a44ceb61e26f9
+Description: Pseudo-Doppler Radio Direction Finding system
+ A pseudo-Doppler radio direction finding (RDF) system implementation in Rust.
+ Processes stereo audio from a rotating antenna array to calculate radio signal
+ bearings with high accuracy (~1-2° with correlation method).
+ .
+ Features:
+ - Two bearing calculation methods (zero-crossing and I/Q correlation)
+ - Digital phase-locked loop (DPLL) for robust north reference tracking
+ - Automatic gain control (AGC) for varying signal strengths
+ - Real-time audio processing with low latency
+ - CLI with configurable parameters
+
+Package: smartclock-utils
+Version: 1.10.13-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/smartclock
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 8468
+Depends: libc6 (>= 2.34)
+Breaks: smartclockmon (<< 1.10.13-1)
+Replaces: smartclockmon (<< 1.10.13-1)
+Priority: optional
+Section: utils
+Filename: pool/main/s/smartclock-utils/smartclock-utils_1.10.13-1_amd64.deb
+Size: 2370252
+SHA256: 32720ce568932d5123b175359c767f59a1eeed93ab09a41f4fb423640fb35711
+SHA1: b6248957325227cec8bc89e9de16b8334a4cfdff
+MD5sum: 0196d6001c0350f53e37ec957b91649a
+Description: Command-line tools and a simulator for SmartClock GPS receivers
+ Command-line tools for HP / Symmetricom SmartClock GPS time and frequency
+ reference receivers, spoken to over RS-232: smartclock-cli for queries,
+ diagnostics, transcripts, ROM, EEPROM and firmware work, directly or through a
+ smartclockd daemon, and smartclock-sim, a simulated receiver, and
+ smartclock-gps-feed, which runs the GPS engine on a host and feeds a receiver's
+ engine port from gpsd, a UBX recording or a made-up sky.  The daemon and web
+ view are in smartclockmon.
+
+Package: smartclockmon
+Version: 1.10.13-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/smartclock
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 15391
+Depends: adduser, libc6 (>= 2.34), smartclock-utils (= 1.10.13-1)
+Recommends: temper (>= 1.3.0)
+Priority: optional
+Section: utils
+Filename: pool/main/s/smartclockmon/smartclockmon_1.10.13-1_amd64.deb
+Size: 2783236
+SHA256: 9175989a706bc912108c1e7b9a21ef20b09108549347a2553c9771453671fe66
+SHA1: 3a362ce38d645a63dd2a76da308fcdc295b57119
+MD5sum: aac0f7683aaff05fba55663d0a1f4d37
+Description: Logging daemon, web view and exporter for SmartClock GPS receivers
+ Logging daemon, web view, Prometheus exporter and room-sensor logger for HP /
+ Symmetricom SmartClock GPS time and frequency reference receivers, spoken to
+ over RS-232.  The daemon holds the serial port open and records oscillator and
+ holdover history so it accumulates whether or not anyone is watching.  The
+ command-line tools come from smartclock-utils.
+
+Package: temper
+Version: 3.0.2-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/temper
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 1287
+Depends: adduser, libc6 (>= 2.34)
+Priority: optional
+Section: utils
+Filename: pool/main/t/temper/temper_3.0.2-1_amd64.deb
+Size: 442604
+SHA256: efaabfc1b6da87ed22ca7e28462a43849de8bcb075604da3dfaa556beb7f20a3
+SHA1: 05c22b4de25014a6729b8592999a34cdd39f31c3
+MD5sum: 65fa8da76cc7c140b02641688a5b7ee0
+Description: Command-line tool for PCsensor TEMPerGold, TEMPerHUM and TEMPer2 USB sticks
+ temper reads a PCsensor TEMPerGold or TEMPer2 USB thermometer or a TEMPerHUM
+ thermometer and hygrometer over hidraw: the reading, what the stick reports
+ about itself, and a JSON Lines log.  Access to the stick's hidraw node is given
+ to group temper and to the user at the seat.
+
+Package: tsproxy
+Version: 1.1.0
+Architecture: amd64
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 22101
+Homepage: https://github.com/charlieh0tel/tsproxy
+Priority: optional
+Section: net
+Filename: pool/main/t/tsproxy/tsproxy_1.1.0_amd64.deb
+Size: 6684200
+SHA256: ea2caabc4c52cc88fad4d49a936c182effa664b7bd69a20f38c4e21f36f67a0c
+SHA1: dd28c8c708b80cc0ea934b45a1d1695d392e60e7
+MD5sum: 1aef9bba6f238202a54746f1b3238a28
+Description: Expose a TCP service to a tailnet
+ tsproxy joins a tailnet as its own host and forwards connections it
+ receives there to a TCP service reachable from the machine it runs on.
+ .
+ A systemd user unit, tsproxy@.service, runs one proxy per tailnet host
+ name.
+
+Package: usbrelay-rs
+Version: 0.1.3-1
+Architecture: amd64
+Homepage: https://github.com/charlieh0tel/usbrelay-rs
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 856
+Depends: libc6 (>= 2.34), libftdi1-2 (>= 1.2)
+Priority: optional
+Section: utility
+Filename: pool/main/u/usbrelay-rs/usbrelay-rs_0.1.3-1_amd64.deb
+Size: 306480
+SHA256: affc580cfd3bbcb1dc50e5f42a46488ec8123a41966d441337b038fc45dcc5e1
+SHA1: fa16aae110015fdd96d074f5e1df74087ddd481f
+MD5sum: 0ff58d6c7165fd5eaa5947863b5d4a81
+Description: USB relay support
+ USB relay utilities.
+
+Package: w6otx
+Version: 0.9.1-1
+Architecture: amd64
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 2424
+Depends: libc6 (>= 2.34)
+Priority: optional
+Section: utility
+Filename: pool/main/w/w6otx/w6otx_0.9.1-1_amd64.deb
+Size: 723664
+SHA256: 18c3abbef191df9fca3e8e8ad6844ffc749bf2a3ae94ee867329446e28a3d7d3
+SHA1: d7768096c5a901d000c03f2d535380f5600581c4
+MD5sum: 33c8648c8ff9ac782fe1874f97749af9
+Description: Power control CLI and web app for W6OTX repeater system.
+ Care and feeding of the W6OTX repeaters.
+ .
+ 73 DE AI6KG
+
+Package: weather-rs
+Version: 0.13.2-1
+Architecture: amd64
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 8618
+Depends: ca-certificates, libasound2 (>= 1.0.29), libc6 (>= 2.34), libespeak-ng1 (>= 1.50+dfsg), sox
+Conflicts: weather (<< 0.9.12)
+Replaces: weather (<< 0.9.12)
+Priority: optional
+Section: utils
+Filename: pool/main/w/weather-rs/weather-rs_0.13.2-1_amd64.deb
+Size: 2450816
+SHA256: 00754b2305b29cf653b5dbf1ac557798ea1eeebf7a0c36662d767767b3102eaf
+SHA1: e78090d28d881bea88e9bc4bcfa07a08d06eb365
+MD5sum: fc4dca5a7f1c1ccade2ad45bdcf6433e
+Description: Weather reports (METARs, NWS forecasts and alerts) with text-to-speech
+ wx reports the weather for a station, coordinates, a US address or a
+ place name: current conditions (METARs) from aviationweather.gov, and the
+ National Weather Service's forecast and alerts from api.weather.gov.  It
+ prints them, speaks them with eSpeak NG or Google Cloud Text-to-Speech,
+ writes them to audio files, or plays them on an AllStar node.
+
+Package: wg-netns
+Version: 1.0.2-1+ci23993564208~git449188e1
+Architecture: all
+Maintainer: Christopher Hoover <ch@murgatroid.com>
+Installed-Size: 35
+Depends: python3:any
+Priority: optional
+Section: contrib/net
+Filename: pool/main/w/wg-netns/wg-netns_1.0.2-1+ci23993564208~git449188e1_all.deb
+Size: 6996
+SHA256: c4a8c4e90711a418d41cc162e402bf2f762ef39cb0318572e9384d7a01b38d90
+SHA1: 3a39121b90e224ffe3903cc2020424aa187a0818
+MD5sum: 870a9543c8ac2022ffa13c26469cfcd9
+Description: Wireguard in network namespaces.
+ Support for setting up wireguard in network namespaces.
+
