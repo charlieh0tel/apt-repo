@@ -28,6 +28,7 @@ sudo apt-get install rotaryclub   # or any other package
 | [charlieh0tel/asl-dmr-bridge](https://github.com/charlieh0tel/asl-dmr-bridge) | **asl-dmr-bridge** | ASL DMR Bridge |
 | [charlieh0tel/centerclick-chrony](https://github.com/charlieh0tel/centerclick-chrony) | **ntp250-config** | CenterClick NTP250 configuration for Debian with chrony |
 | [charlieh0tel/chronymon](https://github.com/charlieh0tel/chronymon) | **chronymon** | chronyd statistics recorder and web view |
+| [charlieh0tel/cnsclockii](https://github.com/charlieh0tel/cnsclockii) | **cnsclockii** | CNS Clock II GPS receiver: check, set and hold it |
 | [charlieh0tel/jackerymon](https://github.com/charlieh0tel/jackerymon) | **jackerymon** | Jackery Explorer power station monitor over BLE |
 | [charlieh0tel/lantiq-exporter](https://github.com/charlieh0tel/lantiq-exporter) | **lantiq-exporter** | Prometheus exporter for a Lantiq/Falcon GPON ONT |
 | [charlieh0tel/linux_stuff](https://github.com/charlieh0tel/linux_stuff) | **apt-daily-throttle** | Run apt daily jobs at low priority and a quarter of a CPU |
