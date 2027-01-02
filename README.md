@@ -33,6 +33,7 @@ sudo apt-get install rotaryclub   # or any other package
 | [charlieh0tel/lantiq-exporter](https://github.com/charlieh0tel/lantiq-exporter) | **lantiq-exporter** | Prometheus exporter for a Lantiq/Falcon GPON ONT |
 | [charlieh0tel/linux_stuff](https://github.com/charlieh0tel/linux_stuff) | **apt-daily-throttle** | Run apt daily jobs at low priority and a quarter of a CPU |
 | [charlieh0tel/mc683xx-bdm](https://github.com/charlieh0tel/mc683xx-bdm) | **mc683xx-bdm** | Host command line, udev rule and firmware for the mc683xx CPU32 BDM pod |
+| [charlieh0tel/peak-dca75](https://github.com/charlieh0tel/peak-dca75) | **peak-dca75** | Peak Atlas DCA Pro (DCA75) semiconductor analyzer: tests and curves |
 | [charlieh0tel/renogymon](https://github.com/charlieh0tel/renogymon) | **renogymon-aprs** | Report Renogy BMS telemetry to APRS via direwolf |
 |  | **renogymon-archiver** | Export Renogy BMS metrics from VictoriaMetrics to Parquet |
 |  | **renogymon-archiver-puller** | Pull Renogy Parquet archives from the RPi4 over Tailscale |
